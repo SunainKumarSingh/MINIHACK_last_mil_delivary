@@ -1,0 +1,1 @@
+# MINIHACK_last_mil_delivary
